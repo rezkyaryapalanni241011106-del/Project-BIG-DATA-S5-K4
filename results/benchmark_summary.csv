@@ -1,0 +1,5 @@
+format,rows,partitions,size_mb,read_s,agg_s
+CSV (Spark),750000,2,89.19,5.008,3.489
+Parquet (Spark),1500000,2,11.66,2.967,1.465
+Delta (Spark),1500000,2,23.46,1.488,2.124
+CSV Sample 200k (Pandas),200000,1,,0.504,0.059
