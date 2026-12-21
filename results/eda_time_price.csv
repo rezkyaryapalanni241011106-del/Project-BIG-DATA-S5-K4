@@ -1,0 +1,2 @@
+waktu_awal,waktu_akhir,min_price,avg_price,max_price,price_lte_zero
+2019-11-01 00:00:00 UTC,2019-11-30 23:59:59 UTC,0.0,292.46,2574.07,188088

@@ -1,0 +1,6 @@
+lokasi,size_mb
+staging_clean,3581.33
+parquet,3869.36
+delta,3869.48
+csv,11741.74
+parquet_by_date,3604.96

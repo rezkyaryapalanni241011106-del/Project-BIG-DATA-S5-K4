@@ -1,0 +1,5 @@
+format,rows,partitions,files,size_mb,full_scan_s,agg_s,filter_date_s,heavy_s
+CSV,67213463,100,34,11741.74,197.503,90.65,105.838,105.053
+Parquet,67213463,34,34,3869.36,38.414,5.302,0.749,20.672
+Delta Lake,67213463,34,34,3869.48,40.631,6.635,1.112,20.892
+Parquet (partisi event_date),67213463,36,30,3604.96,43.105,5.236,0.177,20.009

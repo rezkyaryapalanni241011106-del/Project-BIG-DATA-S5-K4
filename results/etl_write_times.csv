@@ -1,0 +1,6 @@
+tahap,detik
+staging_clean,638.41
+parquet_incl_enrichment,244.17
+delta,286.83
+csv,227.89
+parquet_by_date,335.62

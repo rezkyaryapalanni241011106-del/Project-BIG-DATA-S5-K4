@@ -1,0 +1,17 @@
+format,query,median_s,min_s,runs
+CSV,full_scan_s,197.503,197.437,197.437;197.503;207.683
+CSV,agg_s,90.65,89.98,89.980;92.243;90.650
+CSV,filter_date_s,105.838,104.703,109.286;104.703;105.838
+CSV,heavy_s,105.053,103.342,105.053;112.477;103.342
+Parquet,full_scan_s,38.414,38.344,43.241;38.344;38.414
+Parquet,agg_s,5.302,4.823,5.302;4.823;5.869
+Parquet,filter_date_s,0.749,0.641,0.641;0.851;0.749
+Parquet,heavy_s,20.672,19.888,20.672;20.941;19.888
+Delta Lake,full_scan_s,40.631,40.282,44.155;40.282;40.631
+Delta Lake,agg_s,6.635,5.55,12.382;5.550;6.635
+Delta Lake,filter_date_s,1.112,1.008,1.112;1.125;1.008
+Delta Lake,heavy_s,20.892,19.578,19.578;21.279;20.892
+Parquet (partisi event_date),full_scan_s,43.105,41.224,49.265;41.224;43.105
+Parquet (partisi event_date),agg_s,5.236,4.984,5.236;5.813;4.984
+Parquet (partisi event_date),filter_date_s,0.177,0.158,0.190;0.177;0.158
+Parquet (partisi event_date),heavy_s,20.009,19.098,21.895;19.098;20.009
